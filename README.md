@@ -1,5 +1,3 @@
-# ProfitShield-Excel-Dashboard
-Interactive Excel dashboard for e-commerce profitability, return analysis and profit leakage identification using Power Query, PivotTables and Slicers.
 # ProfitShield – E-commerce Return & Profit Leakage Analysis
 
 ## Project Overview
@@ -63,7 +61,7 @@ This project helps identify these issues and provides data-driven business recom
 
 ## Interactive Dashboard
 
-![ProfitShield Dashboard](Dashboard/ProfitShield_Dashboard.png)
+![ProfitShield Dashboard](![ProfitShield Dashboard](ProfitShield_Dashboard.png))
 
 ## Dashboard Features
 - Six dynamic KPI cards
@@ -90,15 +88,19 @@ This project helps identify these issues and provides data-driven business recom
 - Optimize discount strategies.
 - Monitor shipping carrier performance.
 
-## Project Structure
+## Project Files
 
-- Raw_Dataset/
-- Cleaned_Dataset/
-- Excel_Workbook/
-- Dashboard/
-- Documentation/
-- Screenshots/
-- README.md
+| File | Description |
+|---|---|
+| [Excel Workbook](ProfitShield_Analysis.xlsx) | Complete interactive Excel dashboard |
+| [Raw Dataset](ProfitShield_Raw.csv) | Original e-commerce dataset |
+| [Cleaned Dataset](ProfitShield_Cleaned.csv) | Processed and cleaned dataset |
+| [Dashboard](ProfitShield_Dashboard.png) | Final dashboard preview |
+| [Project Report](Project_Report.pdf) | Complete project documentation |
+| [Data Cleaning Report](Data_Cleaning_Report.pdf) | Data transformation process |
+| [Business Insights](Business_Insights.pdf) | Findings and recommendations |
+| [Before Cleaning](Before_Cleaning.png) | Raw data profiling screenshot |
+| [After Duplicate Removal](After_Duplicates_Removal.png) | Data cleaning verification |
 
 ## How to Use
 1. Download the Excel workbook.
